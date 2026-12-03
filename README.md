@@ -53,6 +53,12 @@ Restart Mari after installation. The default Windows target is
 dcc-mcp-mari install --dcc-path <mari-executable> --python <python> --script-dir "D:/Mari/Scripts" --yes --json
 ```
 
+Use `dcc-mcp-mari verify --dcc-path <mari-executable> --python <python> --json`
+to check readiness. The readiness probe selects by DCC type, not by the
+receipted Mari instance, so with multiple instances it may probe a different
+one. Inspect `detected.sidecar.entry` and confirm the intended instance before
+relying on the result.
+
 Uninstall only this adapter's startup files:
 
 ```powershell
@@ -70,6 +76,11 @@ dcc-mcp-mari uninstall --dcc-path <mari-executable> --python <python> --yes --js
 All host mutations require a live Mari process. File inputs must be existing
 absolute paths, output parents must already exist, and destructive operations
 are explicitly annotated for DCC-MCP clients.
+
+Texture export runs in the background. Its completion check waits for planned
+files to be non-empty and stable, but does not distinguish newly exported files
+from existing files at the same paths. Use a fresh, existing output directory
+and check the result before retrying or relying on exported files.
 
 ## Development
 
