@@ -4,7 +4,7 @@ description: >-
   Inspect and edit Mari node graphs and channel layer stacks through typed host
   operations. Use for graph construction, connections, layers, and blend state.
 license: MIT
-compatibility: "Mari 5.0+; external sidecar Python 3.9+; dcc-mcp-core 0.19.91+"
+compatibility: "Mari 5.0+; external sidecar Python 3.9+; dcc-mcp-core 0.22.2+"
 allowed-tools: Python
 metadata:
   dcc-mcp:
