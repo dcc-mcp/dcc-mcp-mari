@@ -23,7 +23,7 @@ def _successful_probe(command, **_kwargs):
         json.dumps(
             {
                 "python": sys.version.split()[0],
-                "core": "0.19.91",
+                "core": "0.22.2",
                 "adapter": __version__,
             }
         )
