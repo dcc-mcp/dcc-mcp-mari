@@ -36,12 +36,29 @@ Python environment.
 
 ## Install
 
+Install the standard DCC-MCP CLI first. It is the supported way to discover
+hosts, install adapters, and register skills for agent sessions.
+
+```powershell
+irm https://raw.githubusercontent.com/dcc-mcp/dcc-mcp-cli/main/scripts/install-cli.ps1 | iex
+dccmcp --version
+dccmcp install --dcc-type mari --yes
+dccmcp doctor --dcc-type mari
+```
+
+The `dcc-mcp-cli` command remains available as a compatibility alias for
+existing scripts. See the [CLI repository](https://github.com/dcc-mcp/dcc-mcp-cli)
+for platform-specific installers and release assets.
+
 The authoritative agent-first lifecycle, platform paths, stable JSON schema,
 exit codes, recovery behavior, and troubleshooting are in
 [`install.md`](install.md).
 
+Custom Mari executables or script directories are the host-side exception: use
+the adapter-owned commands below after preparing the external interpreter with
+the adapter wheel and `dcc-mcp-core>=0.22.2`:
+
 ```powershell
-python -m pip install dcc-mcp-mari
 dcc-mcp-mari install --dcc-path <mari-executable> --python <python> --dry-run --json
 dcc-mcp-mari install --dcc-path <mari-executable> --python <python> --yes --json
 ```
