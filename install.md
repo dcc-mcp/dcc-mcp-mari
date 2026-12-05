@@ -7,7 +7,7 @@ This is the adapter-owned, agent-first installation contract for
 ## Requirements
 
 - Foundry Mari 5.0 or newer.
-- An external Python 3.9 or newer with `dcc-mcp-core>=0.19.91` and the exact
+- An external Python 3.9 or newer with `dcc-mcp-core>=0.22.2` and the exact
   requested `dcc-mcp-mari` wheel installed. Mari's embedded Python does not
   host the Core runtime.
 - Permission to write Mari's per-user `Scripts` directory.
@@ -118,7 +118,7 @@ closed instead of guessing ownership.
 
 - Exit `10`, stage `host`: pass the exact Mari executable with `--dcc-path`.
 - Exit `10`, stage `python` or `core`: use the external Python where the wheel
-  and `dcc-mcp-core>=0.19.91` are installed.
+  and `dcc-mcp-core>=0.22.2` are installed.
 - Exit `10`, stage `partial_install`: inspect with `status`, close Mari, then
   rerun `install --repair --yes` using the same paths.
 - Exit `40`, stage `bootstrap`: inspect the bounded JSONL error record at

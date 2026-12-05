@@ -4,7 +4,7 @@ description: >-
   Manage Mari geometry entities and paint channels through typed host operations.
   Use for geometry import/selection/removal and channel lifecycle work.
 license: MIT
-compatibility: "Mari 5.0+; external sidecar Python 3.9+; dcc-mcp-core 0.19.91+"
+compatibility: "Mari 5.0+; external sidecar Python 3.9+; dcc-mcp-core 0.22.2+"
 allowed-tools: Python
 metadata:
   dcc-mcp:

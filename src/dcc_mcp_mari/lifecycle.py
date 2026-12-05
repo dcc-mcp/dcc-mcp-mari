@@ -21,7 +21,7 @@ from .__version__ import __version__
 SCHEMA_VERSION = "1.0"
 MINIMUM_MARI = (5, 0)
 MINIMUM_PYTHON = (3, 9)
-MINIMUM_CORE = (0, 19, 91)
+MINIMUM_CORE = (0, 22, 2)
 RECEIPT_RELATIVE = Path(".dcc-mcp/receipts/mari.json")
 PYTHON_PROBE = """
 import json
@@ -338,7 +338,7 @@ def _preflight(request: LifecycleRequest) -> tuple[Path, dict[str, Any]]:
             EXIT_PREFLIGHT, "core", "dcc-mcp-core is not installed in the selected Python"
         )
     if _parse_version(core_version) < MINIMUM_CORE:
-        raise LifecycleFailure(EXIT_PREFLIGHT, "core", "dcc-mcp-core 0.19.91+ is required")
+        raise LifecycleFailure(EXIT_PREFLIGHT, "core", "dcc-mcp-core 0.22.2+ is required")
     if adapter_version != request.version:
         raise LifecycleFailure(
             EXIT_PREFLIGHT,
