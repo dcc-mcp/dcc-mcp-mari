@@ -5,7 +5,7 @@ description: >-
   Use for connection checks, project discovery, create/open/save/close, and
   archive, rename, duplicate, and remove workflows. Not for arbitrary Python execution.
 license: MIT
-compatibility: "Mari 5.0+; external sidecar Python 3.9+; dcc-mcp-core 0.19.91+"
+compatibility: "Mari 5.0+; external sidecar Python 3.9+; dcc-mcp-core 0.22.2+"
 allowed-tools: Python
 metadata:
   dcc-mcp:
