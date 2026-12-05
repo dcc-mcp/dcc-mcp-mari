@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.3.1](https://github.com/dcc-mcp/dcc-mcp-mari/compare/v0.3.0...v0.3.1) (2026-12-05)
+
+
+### Bug Fixes
+
+* require dcc-mcp-core 0.22.2 for the shared registry ([#16](https://github.com/dcc-mcp/dcc-mcp-mari/issues/16)) ([c36a71e](https://github.com/dcc-mcp/dcc-mcp-mari/commit/c36a71ea0f2d6e6d36eca5bada73717752b48c10))
+
+
+### Documentation
+
+* clarify Mari readiness and export checks ([8d18132](https://github.com/dcc-mcp/dcc-mcp-mari/commit/8d18132ea4b4d943ac60065a9f3f57843428c92e))
+* refresh the generated DCC-MCP host matrix pointer ([92619d8](https://github.com/dcc-mcp/dcc-mcp-mari/commit/92619d8448b5e20b5d694779ec8c6a7bd84f8507))
+* refresh the generated DCC-MCP host matrix pointer ([620dda4](https://github.com/dcc-mcp/dcc-mcp-mari/commit/620dda40816a71664075e404b31d296fb00ccf63))
+* refresh the generated DCC-MCP host matrix pointer ([#12](https://github.com/dcc-mcp/dcc-mcp-mari/issues/12)) ([47e3b3f](https://github.com/dcc-mcp/dcc-mcp-mari/commit/47e3b3fd2147439812f43867addf8b5a854a1c6e))
+
 ## [0.3.0](https://github.com/dcc-mcp/dcc-mcp-mari/compare/v0.2.1...v0.3.0) (2026-08-25)
 
 
