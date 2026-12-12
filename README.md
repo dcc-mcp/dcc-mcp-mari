@@ -1,21 +1,28 @@
-# dcc-mcp-mari
+# DCC Buddy for Mari
 
-Production-oriented [DCC-MCP](https://github.com/dcc-mcp) adapter for Foundry
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dcc-buddy-mari-dark.svg">
+    <img src="docs/assets/dcc-buddy-mari.svg" alt="DCC Buddy for Mari" width="600">
+  </picture>
+</p>
+
+Production-oriented [DCC Buddy](https://github.com/dcc-mcp) adapter for Foundry
 Mari. It exposes project, geometry, channel, node graph, layer, shader, image,
 and texture-export workflows as typed tools without arbitrary Python execution.
-The host plugin supports Mari 5.0 and newer while keeping the DCC-MCP runtime
+The host plugin supports Mari 5.0 and newer while keeping the DCC Buddy runtime
 in a separately installed Python 3.9+ sidecar.
 
 <!-- dcc-mcp-coverage-pointer:start -->
 <!-- Generated from dcc-mcp-catalog.yml by scripts/generate_adapter_pointer.py in dcc-mcp/dcc-mcp-core. Do not edit by hand. -->
-## Part of the DCC-MCP host matrix
+## Part of the DCC Buddy host matrix
 
 **dcc-mcp-mari** — Mari adapter for typed project, geometry, channel, node-graph, layer,
 shader, image, and export workflows.
 
-It is one of **49 host adapters** in the DCC-MCP catalog. Every adapter speaks the same
-MCP protocol and builds on the same core runtime contract; each one exposes the tools
-its own host needs on top of that.
+It is one of **49 host adapters** in the DCC Buddy catalog. Every adapter speaks the
+same MCP protocol and builds on the same core runtime contract; each one exposes the
+tools its own host needs on top of that.
 
 - [All host adapters and install metadata](https://dcc-mcp.github.io/ecosystem)
 - [Host matrix on the core README](https://github.com/dcc-mcp/dcc-mcp-core#readme)
@@ -29,7 +36,7 @@ Re-run the generator after changing the catalog.
 ## Architecture
 
 Mari loads a small standard-library plugin on its GUI thread. The plugin owns an
-authenticated loopback socket and starts the separately installed DCC-MCP
+authenticated loopback socket and starts the separately installed DCC Buddy
 sidecar. A Qt timer executes bounded Mari API commands on the host thread, while
 networking, discovery, jobs, and Gateway integration stay outside Mari's bundled
 Python environment.
@@ -75,7 +82,7 @@ dcc-mcp-mari uninstall --dcc-path <mari-executable> --python <python> --yes --js
 
 All host mutations require a live Mari process. File inputs must be existing
 absolute paths, output parents must already exist, and destructive operations
-are explicitly annotated for DCC-MCP clients.
+are explicitly annotated for DCC Buddy clients.
 
 Texture export runs in the background. Its completion check waits for planned
 files to be non-empty and stable, but does not distinguish newly exported files

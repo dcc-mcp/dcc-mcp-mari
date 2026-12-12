@@ -1,5 +1,10 @@
 # Mari Install SOP v1
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dcc-buddy-mari-icon-dark.svg">
+  <img align="right" src="docs/assets/dcc-buddy-mari-icon.svg" width="32" height="32" alt="">
+</picture>
+
 This is the adapter-owned, agent-first installation contract for
 `dcc-mcp-mari`. The canonical raw document is
 <https://raw.githubusercontent.com/dcc-mcp/dcc-mcp-mari/main/install.md>.

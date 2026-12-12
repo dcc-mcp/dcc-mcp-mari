@@ -48,7 +48,7 @@ class PluginRuntime:
         except Exception:
             self.stop()
             raise
-        self._log("DCC-MCP Mari started; sidecar log: %s" % self.log_path)
+        self._log("DCC Buddy for Mari started; sidecar log: %s" % self.log_path)
 
     @property
     def running(self) -> bool:
@@ -78,7 +78,7 @@ class PluginRuntime:
         if self._child is not None and self._child.poll() is not None:
             code = self._child.returncode
             self._child = None
-            self._log("DCC-MCP Mari sidecar exited with code %s; see %s" % (code, self.log_path))
+            self._log("DCC Buddy sidecar exited (code %s). See %s" % (code, self.log_path))
 
     def stop(self) -> None:
         """Release only resources owned by this plugin runtime."""
@@ -190,7 +190,7 @@ class PluginRuntime:
                 raise RuntimeError("server_path.txt is missing; reinstall the Mari plugin")
             server = Path(path_file.read_text(encoding="utf-8").strip()).expanduser().resolve()
         if not server.is_file():
-            raise RuntimeError("DCC-MCP Mari server not found: %s" % server)
+            raise RuntimeError("DCC Buddy for Mari server not found: %s" % server)
 
         env = dict(os.environ)
         env["DCC_MCP_MARI_BRIDGE_HOST"] = "127.0.0.1"

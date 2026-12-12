@@ -1,0 +1,31 @@
+{
+  "product": "DCC Buddy",
+  "host": "mari",
+  "source": "dcc-mcp/artwork",
+  "revision": "93d5f7b55ddb6877c1e3857d3e64252e6b17d667",
+  "version": "0.2.0-rc.1",
+  "manifest": "studio/adapters/manifest.json",
+  "manifestSha256": "29e3a18cd433cdf2c53e8a2fc39cbd134d61b2cbda1989c59490e35a804f4e74",
+  "assets": [
+    {
+      "path": "docs/assets/dcc-buddy-mari.svg",
+      "source": "studio/adapters/mari/lockup-light.svg",
+      "sha256": "d8cc132c47dde2d789c1b43c098779b5ef627b4c5dfd7896ada9d2e939d7de4d"
+    },
+    {
+      "path": "docs/assets/dcc-buddy-mari-dark.svg",
+      "source": "studio/adapters/mari/lockup-dark.svg",
+      "sha256": "1a7f0f14de8c90211261dc79c3fa05869dec7dedca2cd35f843bf843c8e0d4a7"
+    },
+    {
+      "path": "docs/assets/dcc-buddy-mari-icon.svg",
+      "source": "studio/adapters/mari/icon-light.svg",
+      "sha256": "3b4f4fd1205f73fd35e3e3065aa83f0cdf73455489ae94b8a444eeae2de0c1a2"
+    },
+    {
+      "path": "docs/assets/dcc-buddy-mari-icon-dark.svg",
+      "source": "studio/adapters/mari/icon-dark.svg",
+      "sha256": "1a39a910c4ed46cafe32b235d8d7bcad0ad61ed45fd6d9179b09609e0e0913f1"
+    }
+  ]
+}
