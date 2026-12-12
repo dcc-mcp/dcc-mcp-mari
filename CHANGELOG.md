@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.4.0](https://github.com/dcc-mcp/dcc-mcp-mari/compare/v0.3.1...v0.4.0) (2026-12-12)
+
+
+### Features
+
+* refresh DCC Buddy branding for Mari ([3b1eea4](https://github.com/dcc-mcp/dcc-mcp-mari/commit/3b1eea48ab8a7ec68a19520ec38612fb94301313))
+* refresh DCC Buddy branding for Mari ([13b409c](https://github.com/dcc-mcp/dcc-mcp-mari/commit/13b409cbbe51b8b09b55d76c9b4797799a3adbe0))
+
+
+### Documentation
+
+* pin published package images to the artwork revision ([73ef8d2](https://github.com/dcc-mcp/dcc-mcp-mari/commit/73ef8d21d8220ec147a978f619404d0f427cf629))
+
 ## [0.3.1](https://github.com/dcc-mcp/dcc-mcp-mari/compare/v0.3.0...v0.3.1) (2026-12-05)
 
 
