@@ -49,6 +49,23 @@ def test_ci_runs_explicit_lifecycle_plan_and_receipt_round_trip() -> None:
     assert "Lifecycle plan and receipt round-trip" in names
 
 
+def test_readme_leads_with_the_standard_cli_install_path() -> None:
+    readme = (REPOSITORY_ROOT / "README.md").read_text(encoding="utf-8")
+
+    cli_start = readme.index("## Install")
+    exception_start = readme.index("host-side exception", cli_start)
+    adapter_start = readme.index("dcc-mcp-mari install --dcc-path", exception_start)
+
+    cli_section = readme[cli_start:adapter_start]
+    assert "dccmcp install --dcc-type mari --yes" in cli_section
+    assert "install-cli.ps1" in cli_section
+    assert cli_section.index("install-cli.ps1") < cli_section.index(
+        "dccmcp install --dcc-type mari --yes"
+    )
+    assert "python -m pip install dcc-mcp-mari" not in readme
+    assert "host-side exception" in cli_section
+
+
 def test_install_guide_wheel_pin_tracks_release_metadata() -> None:
     guide = (REPOSITORY_ROOT / "install.md").read_text(encoding="utf-8")
     project = (REPOSITORY_ROOT / "pyproject.toml").read_text(encoding="utf-8")
