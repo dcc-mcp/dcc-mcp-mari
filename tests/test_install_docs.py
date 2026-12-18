@@ -56,10 +56,14 @@ def test_readme_leads_with_the_standard_cli_install_path() -> None:
     exception_start = readme.index("host-side exception", cli_start)
     adapter_start = readme.index("dcc-mcp-mari install --dcc-path", exception_start)
 
-    assert "dccmcp install --dcc-type mari --yes" in readme[cli_start:adapter_start]
-    assert "install-cli.ps1" in readme[cli_start:adapter_start]
+    cli_section = readme[cli_start:adapter_start]
+    assert "dccmcp install --dcc-type mari --yes" in cli_section
+    assert "install-cli.ps1" in cli_section
+    assert cli_section.index("install-cli.ps1") < cli_section.index(
+        "dccmcp install --dcc-type mari --yes"
+    )
     assert "python -m pip install dcc-mcp-mari" not in readme
-    assert "host-side exception" in readme[cli_start:adapter_start]
+    assert "host-side exception" in cli_section
 
 
 def test_install_guide_wheel_pin_tracks_release_metadata() -> None:

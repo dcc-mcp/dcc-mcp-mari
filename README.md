@@ -41,6 +41,13 @@ hosts, install adapters, and register skills for agent sessions.
 
 ```powershell
 irm https://raw.githubusercontent.com/dcc-mcp/dcc-mcp-cli/main/scripts/install-cli.ps1 | iex
+```
+
+The installer updates the user `PATH` but not the current terminal session. Close
+this terminal and open a new one before running the commands below, otherwise
+`dccmcp` may not be found.
+
+```powershell
 dccmcp --version
 dccmcp install --dcc-type mari --yes
 dccmcp doctor --dcc-type mari
