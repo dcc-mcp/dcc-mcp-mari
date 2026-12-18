@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.4.1](https://github.com/dcc-mcp/dcc-mcp-mari/compare/v0.4.0...v0.4.1) (2026-12-18)
+
+
+### Documentation
+
+* document new terminal and assert CLI install order ([09faa7e](https://github.com/dcc-mcp/dcc-mcp-mari/commit/09faa7ef50bcafdee44dcbb2fa0afc808ad7ec50))
+* make CLI the standard install path ([#15](https://github.com/dcc-mcp/dcc-mcp-mari/issues/15)) ([24fe4b8](https://github.com/dcc-mcp/dcc-mcp-mari/commit/24fe4b881cde892b5ee5fde7e3db34e9ae9f8542))
+
 ## [0.4.0](https://github.com/dcc-mcp/dcc-mcp-mari/compare/v0.3.1...v0.4.0) (2026-12-15)
 
 
