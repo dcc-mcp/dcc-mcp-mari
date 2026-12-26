@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.2](https://github.com/dcc-mcp/dcc-mcp-mari/compare/v0.4.1...v0.4.2) (2026-12-26)
+
+
+### Documentation
+
+* refresh the generated DCC Buddy host matrix pointer ([#21](https://github.com/dcc-mcp/dcc-mcp-mari/issues/21)) ([a53d78b](https://github.com/dcc-mcp/dcc-mcp-mari/commit/a53d78b18389dfda14db5bdc9e59350738d9de39))
+
 ## [0.4.1](https://github.com/dcc-mcp/dcc-mcp-mari/compare/v0.4.0...v0.4.1) (2026-12-18)
 
 
